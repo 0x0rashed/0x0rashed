@@ -1,4 +1,8 @@
 
+<p align="center">
+  <img src="https://github.com/0x0rashed.png" alt="Rashed's Profile Picture" width="160" />
+</p>
+
 <h1 align="center">Hey 👋, I'm Rashed</h1>
 <h3 align="center">Web3 & Blockchain Researcher | Crypto Enthusiast 🇧🇩</h3>
 
